@@ -1,0 +1,2697 @@
+{
+ "categories": [
+  {
+   "id": "cpu",
+   "name": "CPU",
+   "full": "CPU – Bộ vi xử lý"
+  },
+  {
+   "id": "mobo",
+   "name": "Mainboard",
+   "full": "Mainboard – Bo mạch chủ"
+  },
+  {
+   "id": "ram",
+   "name": "RAM",
+   "full": "RAM – Bộ nhớ trong"
+  },
+  {
+   "id": "gpu",
+   "name": "VGA",
+   "full": "VGA – Card đồ họa"
+  },
+  {
+   "id": "storage",
+   "name": "Ổ cứng",
+   "full": "Ổ lưu trữ – SSD / HDD"
+  },
+  {
+   "id": "cooler",
+   "name": "Tản nhiệt",
+   "full": "Tản nhiệt CPU"
+  },
+  {
+   "id": "psu",
+   "name": "Nguồn",
+   "full": "Nguồn – PSU"
+  },
+  {
+   "id": "case",
+   "name": "Case",
+   "full": "Vỏ case"
+  }
+ ],
+ "category_info": {
+  "cpu": {
+   "what": "Bộ não của máy, thực hiện mọi phép tính. Quyết định độ mượt khi đa nhiệm, FPS trong game eSports và tốc độ render, xuất video.",
+   "checks": [
+    "Socket phải khớp mainboard: LGA1700, LGA1851, AM4 hay AM5",
+    "Intel hậu tố F không có iGPU: bắt buộc mua VGA rời",
+    "Nhiệt lượng tỏa ra (W) quyết định cần tản mạnh tới đâu"
+   ]
+  },
+  "mobo": {
+   "what": "Bảng mạch kết nối mọi linh kiện. Main quyết định CPU nào lắp được, loại RAM, số khe SSD, cổng USB và khả năng nâng cấp sau này.",
+   "checks": [
+    "Cùng socket với CPU",
+    "Loại RAM (DDR4 hay DDR5) do main quyết định",
+    "Kích thước ATX / mATX / Mini-ITX phải vừa case",
+    "VRM đủ khỏe nếu dùng CPU cao cấp"
+   ]
+  },
+  "ram": {
+   "what": "Bộ nhớ tạm chứa dữ liệu các ứng dụng đang chạy. Thiếu RAM, máy phải dùng ổ cứng thay thế nên giật, lag rõ rệt.",
+   "checks": [
+    "Cùng loại DDR với mainboard",
+    "Mua kit 2 thanh để chạy kênh đôi (dual-channel)",
+    "16GB phổ thông, 32GB cho gaming/stream, 64GB+ cho đồ họa"
+   ]
+  },
+  "gpu": {
+   "what": "Xử lý hình ảnh 3D. Quyết định FPS game ở độ phân giải cao, đồng thời tăng tốc dựng phim, render 3D và AI.",
+   "checks": [
+    "VRAM: 8GB đủ cho 1080p, 12–16GB cho 2K trở lên",
+    "Chiều dài card phải vừa case",
+    "Công suất và đầu cắm nguồn: 8-pin hay 12V-2x6"
+   ]
+  },
+  "storage": {
+   "what": "Nơi lưu Windows, phần mềm, game và dữ liệu lâu dài. Ổ nhanh giúp khởi động máy, mở ứng dụng và tải màn chơi nhanh hơn.",
+   "checks": [
+    "Ổ cài Windows nên là SSD NVMe",
+    "Chip TLC bền hơn QLC; có DRAM cache ổn định hơn DRAM-less",
+    "Mỗi game AAA hiện nay chiếm 100–150GB"
+   ]
+  },
+  "cooler": {
+   "what": "Hút nhiệt từ CPU và thải ra không khí. Tản yếu khiến CPU chạm 100°C và tự hạ xung (throttle), mất hiệu năng.",
+   "checks": [
+    "Khả năng tản (W) phải ≥ nhiệt CPU tỏa ra",
+    "Tản khí: chiều cao ≤ giới hạn của case",
+    "Tản nước AIO: case phải có chỗ lắp radiator 240/360mm"
+   ]
+  },
+  "psu": {
+   "what": "Biến điện lưới 220V thành điện một chiều 12V, 5V, 3.3V cho linh kiện. Nguồn kém có thể kéo theo hỏng cả dàn máy.",
+   "checks": [
+    "Công suất dư 25–40% so với tải thực tế",
+    "Hãng uy tín, có chứng nhận 80 Plus",
+    "Đủ đầu cắm cho VGA (8-pin PCIe hoặc 12V-2x6)"
+   ]
+  },
+  "case": {
+   "what": "Khung bảo vệ linh kiện, quyết định luồng gió làm mát và độ dễ lắp ráp, đi dây.",
+   "checks": [
+    "Hỗ trợ kích thước mainboard",
+    "Chiều dài VGA và chiều cao tản tối đa",
+    "Mặt trước dạng lưới thoáng hơn mặt kính kín"
+   ]
+  }
+ },
+ "parts": {
+  "cpu": [
+   {
+    "id": "i3-14100f",
+    "name": "Intel Core i3-14100F",
+    "socket": "LGA1700",
+    "cores": "4 nhân / 8 luồng",
+    "clock": "tối đa 4.7 GHz",
+    "ig": 0,
+    "mem": [
+     "DDR4",
+     "DDR5"
+    ],
+    "heat": 110,
+    "gaming": 62,
+    "multi": 30,
+    "oc": false,
+    "price": 2300000,
+    "pros": [
+     "Rẻ, đủ cho văn phòng và game eSports",
+     "Chạy được cả main DDR4 lẫn DDR5"
+    ],
+    "cons": [
+     "Không có iGPU (hậu tố F): bắt buộc có VGA rời",
+     "4 nhân hơi yếu cho game AAA mới và stream"
+    ]
+   },
+   {
+    "id": "i5-14400f",
+    "name": "Intel Core i5-14400F",
+    "socket": "LGA1700",
+    "cores": "10 nhân (6P+4E) / 16 luồng",
+    "clock": "tối đa 4.7 GHz",
+    "ig": 0,
+    "mem": [
+     "DDR4",
+     "DDR5"
+    ],
+    "heat": 148,
+    "gaming": 78,
+    "multi": 55,
+    "oc": false,
+    "price": 3600000,
+    "pros": [
+     "Hiệu năng/giá tốt cho gaming phổ thông",
+     "Đi được với main H610/B760 giá rẻ"
+    ],
+    "cons": [
+     "Không có iGPU",
+     "Nền tảng LGA1700 đã dừng, không còn CPU mới để nâng cấp"
+    ]
+   },
+   {
+    "id": "i9-14900k",
+    "name": "Intel Core i9-14900K",
+    "socket": "LGA1700",
+    "cores": "24 nhân (8P+16E) / 32 luồng",
+    "clock": "tối đa 6.0 GHz",
+    "ig": 5,
+    "mem": [
+     "DDR4",
+     "DDR5"
+    ],
+    "heat": 253,
+    "gaming": 90,
+    "multi": 92,
+    "oc": true,
+    "price": 12500000,
+    "pros": [
+     "Đa nhân rất mạnh",
+     "Mở khóa ép xung (hậu tố K)"
+    ],
+    "cons": [
+     "Rất nóng, ngốn điện: cần AIO 360mm và main VRM khỏe",
+     "Phải cập nhật BIOS mới để tránh lỗi suy giảm điện áp của Intel thế hệ 13/14"
+    ]
+   },
+   {
+    "id": "u5-245k",
+    "name": "Intel Core Ultra 5 245K",
+    "socket": "LGA1851",
+    "cores": "14 nhân (6P+8E) / 14 luồng",
+    "clock": "tối đa 5.2 GHz",
+    "ig": 10,
+    "mem": [
+     "DDR5"
+    ],
+    "heat": 159,
+    "gaming": 80,
+    "multi": 68,
+    "oc": true,
+    "price": 6300000,
+    "pros": [
+     "Tiết kiệm điện hơn Intel thế hệ 14",
+     "iGPU khá, có NPU cho tác vụ AI"
+    ],
+    "cons": [
+     "Chơi game không hơn i5 thế hệ 14 dù đắt hơn",
+     "Chỉ hỗ trợ DDR5, main LGA1851 còn đắt"
+    ]
+   },
+   {
+    "id": "u7-265k",
+    "name": "Intel Core Ultra 7 265K",
+    "socket": "LGA1851",
+    "cores": "20 nhân (8P+12E) / 20 luồng",
+    "clock": "tối đa 5.5 GHz",
+    "ig": 10,
+    "mem": [
+     "DDR5"
+    ],
+    "heat": 250,
+    "gaming": 85,
+    "multi": 88,
+    "oc": true,
+    "price": 8500000,
+    "pros": [
+     "Đa nhân mạnh cho dựng phim, render",
+     "iGPU có Quick Sync hỗ trợ dựng video"
+    ],
+    "cons": [
+     "Chơi game thua Ryzen X3D cùng tầm giá",
+     "Cần tản tốt khi chạy hết tải"
+    ]
+   },
+   {
+    "id": "r5-5600",
+    "name": "AMD Ryzen 5 5600",
+    "socket": "AM4",
+    "cores": "6 nhân / 12 luồng",
+    "clock": "tối đa 4.4 GHz",
+    "ig": 0,
+    "mem": [
+     "DDR4"
+    ],
+    "heat": 76,
+    "gaming": 66,
+    "multi": 40,
+    "oc": true,
+    "price": 2600000,
+    "pros": [
+     "Rẻ, mát, tiết kiệm điện",
+     "Main B550 và RAM DDR4 giá thấp"
+    ],
+    "cons": [
+     "Nền tảng AM4 đã hết vòng đời",
+     "Không có iGPU"
+    ]
+   },
+   {
+    "id": "r5-8600g",
+    "name": "AMD Ryzen 5 8600G",
+    "socket": "AM5",
+    "cores": "6 nhân / 12 luồng",
+    "clock": "tối đa 5.0 GHz",
+    "ig": 14,
+    "mem": [
+     "DDR5"
+    ],
+    "heat": 88,
+    "gaming": 70,
+    "multi": 48,
+    "oc": true,
+    "price": 4600000,
+    "pros": [
+     "iGPU Radeon 760M mạnh: chơi được game nhẹ không cần VGA",
+     "Hợp máy văn phòng nhỏ gọn"
+    ],
+    "cons": [
+     "Cache L3 ít: gắn VGA rời chơi game kém Ryzen 5 7600",
+     "Khe PCIe cho VGA bị giới hạn x8"
+    ]
+   },
+   {
+    "id": "r5-7600",
+    "name": "AMD Ryzen 5 7600",
+    "socket": "AM5",
+    "cores": "6 nhân / 12 luồng",
+    "clock": "tối đa 5.1 GHz",
+    "ig": 4,
+    "mem": [
+     "DDR5"
+    ],
+    "heat": 88,
+    "gaming": 80,
+    "multi": 50,
+    "oc": true,
+    "price": 4800000,
+    "pros": [
+     "Nền tảng AM5 còn được hỗ trợ CPU mới nhiều năm",
+     "Có iGPU cơ bản để xuất hình khi chưa có VGA"
+    ],
+    "cons": [
+     "Chỉ dùng DDR5 nên tổng chi phí cao hơn AM4",
+     "6 nhân hạn chế khi render nặng"
+    ]
+   },
+   {
+    "id": "r7-9700x",
+    "name": "AMD Ryzen 7 9700X",
+    "socket": "AM5",
+    "cores": "8 nhân / 16 luồng",
+    "clock": "tối đa 5.5 GHz",
+    "ig": 4,
+    "mem": [
+     "DDR5"
+    ],
+    "heat": 88,
+    "gaming": 85,
+    "multi": 64,
+    "oc": true,
+    "price": 7800000,
+    "pros": [
+     "8 nhân Zen 5, mát và tiết kiệm điện",
+     "Cân bằng giữa chơi game và làm việc"
+    ],
+    "cons": [
+     "Chơi game thua 9800X3D rõ rệt",
+     "iGPU chỉ đủ xuất hình cơ bản"
+    ]
+   },
+   {
+    "id": "r7-9800x3d",
+    "name": "AMD Ryzen 7 9800X3D",
+    "socket": "AM5",
+    "cores": "8 nhân / 16 luồng + 3D V-Cache",
+    "clock": "tối đa 5.2 GHz",
+    "ig": 4,
+    "mem": [
+     "DDR5"
+    ],
+    "heat": 162,
+    "gaming": 100,
+    "multi": 70,
+    "oc": true,
+    "price": 12500000,
+    "pros": [
+     "CPU chơi game nhanh nhất nhờ 96MB cache 3D V-Cache",
+     "Hợp VGA cao cấp, không gây nghẽn"
+    ],
+    "cons": [
+     "Đắt so với hiệu năng đa nhân",
+     "Phí tiền nếu ghép với VGA tầm thấp"
+    ]
+   },
+   {
+    "id": "r9-9950x",
+    "name": "AMD Ryzen 9 9950X",
+    "socket": "AM5",
+    "cores": "16 nhân / 32 luồng",
+    "clock": "tối đa 5.7 GHz",
+    "ig": 4,
+    "mem": [
+     "DDR5"
+    ],
+    "heat": 230,
+    "gaming": 90,
+    "multi": 100,
+    "oc": true,
+    "price": 15500000,
+    "pros": [
+     "Đa nhân đầu bảng: render, biên dịch code, máy ảo",
+     "Hỗ trợ AVX-512 đầy đủ"
+    ],
+    "cons": [
+     "Nóng, cần tản cao cấp và main VRM tốt",
+     "Chơi game thuần thì 9800X3D rẻ hơn và nhanh hơn"
+    ]
+   },
+   {
+    "id": "i5-12400f",
+    "name": "Intel Core i5-12400F",
+    "socket": "LGA1700",
+    "cores": "6 nhân / 12 luồng",
+    "clock": "tối đa 4.4 GHz",
+    "ig": 0,
+    "mem": [
+     "DDR4",
+     "DDR5"
+    ],
+    "heat": 117,
+    "gaming": 70,
+    "multi": 42,
+    "oc": false,
+    "price": 2400000,
+    "pros": [
+     "Rất rẻ mà vẫn đủ 6 nhân hiệu năng cao",
+     "Mát, tản cơ bản chạy được"
+    ],
+    "cons": [
+     "Không có iGPU",
+     "Thế hệ 12 đã cũ, thua i5-14400F khoảng 10%"
+    ]
+   },
+   {
+    "id": "i5-14400",
+    "name": "Intel Core i5-14400",
+    "socket": "LGA1700",
+    "cores": "10 nhân (6P+4E) / 16 luồng",
+    "clock": "tối đa 4.7 GHz",
+    "ig": 4,
+    "mem": [
+     "DDR4",
+     "DDR5"
+    ],
+    "heat": 148,
+    "gaming": 78,
+    "multi": 55,
+    "oc": false,
+    "price": 4100000,
+    "pros": [
+     "Có iGPU UHD 730: xuất hình khi chưa có VGA",
+     "Quick Sync tăng tốc dựng video"
+    ],
+    "cons": [
+     "Đắt hơn bản F khoảng 500 nghìn",
+     "iGPU chỉ đủ văn phòng"
+    ]
+   },
+   {
+    "id": "i5-14600kf",
+    "name": "Intel Core i5-14600KF",
+    "socket": "LGA1700",
+    "cores": "14 nhân (6P+8E) / 20 luồng",
+    "clock": "tối đa 5.3 GHz",
+    "ig": 0,
+    "mem": [
+     "DDR4",
+     "DDR5"
+    ],
+    "heat": 181,
+    "gaming": 84,
+    "multi": 72,
+    "oc": true,
+    "price": 5200000,
+    "pros": [
+     "Game và đa nhân đều mạnh trong tầm giá",
+     "Ép xung được trên main Z"
+    ],
+    "cons": [
+     "Không iGPU, nóng hơn i5-14400F nhiều",
+     "Cần tản tháp tốt"
+    ]
+   },
+   {
+    "id": "i7-14700k",
+    "name": "Intel Core i7-14700K",
+    "socket": "LGA1700",
+    "cores": "20 nhân (8P+12E) / 28 luồng",
+    "clock": "tối đa 5.6 GHz",
+    "ig": 5,
+    "mem": [
+     "DDR4",
+     "DDR5"
+    ],
+    "heat": 253,
+    "gaming": 88,
+    "multi": 86,
+    "oc": true,
+    "price": 9000000,
+    "pros": [
+     "Đa nhân gần bằng i9 nhưng rẻ hơn nhiều",
+     "Hợp vừa chơi game vừa làm đồ họa"
+    ],
+    "cons": [
+     "Rất nóng: cần AIO 280/360",
+     "Phải cập nhật BIOS do lỗi điện áp thế hệ 13/14"
+    ]
+   },
+   {
+    "id": "u5-225f",
+    "name": "Intel Core Ultra 5 225F",
+    "socket": "LGA1851",
+    "cores": "10 nhân (6P+4E) / 10 luồng",
+    "clock": "tối đa 4.9 GHz",
+    "ig": 0,
+    "mem": [
+     "DDR5"
+    ],
+    "heat": 121,
+    "gaming": 74,
+    "multi": 52,
+    "oc": false,
+    "price": 4600000,
+    "pros": [
+     "Cửa ngõ rẻ nhất vào LGA1851",
+     "Mát, tiết kiệm điện"
+    ],
+    "cons": [
+     "Không iGPU, không Hyper-Threading",
+     "Main LGA1851 + DDR5 khiến tổng chi phí cao"
+    ]
+   },
+   {
+    "id": "u9-285k",
+    "name": "Intel Core Ultra 9 285K",
+    "socket": "LGA1851",
+    "cores": "24 nhân (8P+16E) / 24 luồng",
+    "clock": "tối đa 5.7 GHz",
+    "ig": 10,
+    "mem": [
+     "DDR5"
+    ],
+    "heat": 250,
+    "gaming": 87,
+    "multi": 97,
+    "oc": true,
+    "price": 14500000,
+    "pros": [
+     "Đa nhân đầu bảng phía Intel",
+     "Có NPU, iGPU, Thunderbolt trên main Z890"
+    ],
+    "cons": [
+     "Đắt, chơi game không hơn Ryzen X3D",
+     "Cần AIO 360"
+    ]
+   },
+   {
+    "id": "r5-5500",
+    "name": "AMD Ryzen 5 5500",
+    "socket": "AM4",
+    "cores": "6 nhân / 12 luồng",
+    "clock": "tối đa 4.2 GHz",
+    "ig": 0,
+    "mem": [
+     "DDR4"
+    ],
+    "heat": 76,
+    "gaming": 58,
+    "multi": 37,
+    "oc": true,
+    "price": 1800000,
+    "pros": [
+     "CPU 6 nhân rẻ nhất",
+     "Mát, kèm tản trong hộp"
+    ],
+    "cons": [
+     "Cache L3 chỉ 16MB và PCIe 3.0: chơi game kém 5600",
+     "Không iGPU"
+    ]
+   },
+   {
+    "id": "r7-5700x",
+    "name": "AMD Ryzen 7 5700X",
+    "socket": "AM4",
+    "cores": "8 nhân / 16 luồng",
+    "clock": "tối đa 4.6 GHz",
+    "ig": 0,
+    "mem": [
+     "DDR4"
+    ],
+    "heat": 88,
+    "gaming": 70,
+    "multi": 52,
+    "oc": true,
+    "price": 3600000,
+    "pros": [
+     "8 nhân giá mềm cho AM4",
+     "Nâng cấp tốt cho máy Ryzen đời cũ"
+    ],
+    "cons": [
+     "Nền tảng AM4 hết vòng đời",
+     "Không iGPU"
+    ]
+   },
+   {
+    "id": "r7-5700x3d",
+    "name": "AMD Ryzen 7 5700X3D",
+    "socket": "AM4",
+    "cores": "8 nhân / 16 luồng + 3D V-Cache",
+    "clock": "tối đa 4.1 GHz",
+    "ig": 0,
+    "mem": [
+     "DDR4"
+    ],
+    "heat": 120,
+    "gaming": 85,
+    "multi": 55,
+    "oc": false,
+    "price": 5200000,
+    "pros": [
+     "Nâng cấp game \"đáng tiền nhất\" cho main AM4 cũ",
+     "Chơi game ngang Ryzen 7000 mà vẫn dùng DDR4"
+    ],
+    "cons": [
+     "Không ép xung được",
+     "Không đáng mua mới nếu build từ đầu: AM5 đáng tiền hơn"
+    ]
+   },
+   {
+    "id": "r5-8500g",
+    "name": "AMD Ryzen 5 8500G",
+    "socket": "AM5",
+    "cores": "6 nhân (2 Zen 4 + 4 Zen 4c) / 12 luồng",
+    "clock": "tối đa 5.0 GHz",
+    "ig": 9,
+    "mem": [
+     "DDR5"
+    ],
+    "heat": 65,
+    "gaming": 62,
+    "multi": 40,
+    "oc": true,
+    "price": 3400000,
+    "pros": [
+     "Rẻ, có iGPU Radeon 740M",
+     "Rất mát, hợp máy văn phòng nhỏ"
+    ],
+    "cons": [
+     "4 nhân Zen 4c xung thấp",
+     "PCIe 4.0 x4 cho VGA: không nên gắn VGA rời mạnh"
+    ]
+   },
+   {
+    "id": "r7-8700g",
+    "name": "AMD Ryzen 7 8700G",
+    "socket": "AM5",
+    "cores": "8 nhân / 16 luồng",
+    "clock": "tối đa 5.1 GHz",
+    "ig": 18,
+    "mem": [
+     "DDR5"
+    ],
+    "heat": 88,
+    "gaming": 74,
+    "multi": 60,
+    "oc": true,
+    "price": 7000000,
+    "pros": [
+     "iGPU Radeon 780M mạnh nhất: chơi eSports 1080p không cần VGA",
+     "8 nhân đủ làm việc"
+    ],
+    "cons": [
+     "Đắt so với 7600 + VGA rời rẻ",
+     "Cần RAM DDR5 bus cao để iGPU phát huy"
+    ]
+   },
+   {
+    "id": "r5-9600x",
+    "name": "AMD Ryzen 5 9600X",
+    "socket": "AM5",
+    "cores": "6 nhân / 12 luồng",
+    "clock": "tối đa 5.4 GHz",
+    "ig": 4,
+    "mem": [
+     "DDR5"
+    ],
+    "heat": 88,
+    "gaming": 84,
+    "multi": 54,
+    "oc": true,
+    "price": 5600000,
+    "pros": [
+     "Nhân Zen 5 mới, đơn nhân rất mạnh",
+     "Mát, tiết kiệm điện"
+    ],
+    "cons": [
+     "Chênh 7600 không nhiều mà đắt hơn"
+    ]
+   },
+   {
+    "id": "r7-7800x3d",
+    "name": "AMD Ryzen 7 7800X3D",
+    "socket": "AM5",
+    "cores": "8 nhân / 16 luồng + 3D V-Cache",
+    "clock": "tối đa 5.0 GHz",
+    "ig": 4,
+    "mem": [
+     "DDR5"
+    ],
+    "heat": 120,
+    "gaming": 95,
+    "multi": 63,
+    "oc": false,
+    "price": 10000000,
+    "pros": [
+     "Gần bằng 9800X3D khi chơi game, rẻ hơn",
+     "Mát, chỉ cần tản tháp"
+    ],
+    "cons": [
+     "Đa nhân yếu hơn 9700X",
+     "Không ép xung được"
+    ]
+   },
+   {
+    "id": "r9-9900x",
+    "name": "AMD Ryzen 9 9900X",
+    "socket": "AM5",
+    "cores": "12 nhân / 24 luồng",
+    "clock": "tối đa 5.6 GHz",
+    "ig": 4,
+    "mem": [
+     "DDR5"
+    ],
+    "heat": 162,
+    "gaming": 88,
+    "multi": 86,
+    "oc": true,
+    "price": 11000000,
+    "pros": [
+     "12 nhân cho dựng phim, lập trình",
+     "Mát hơn 9950X nhiều"
+    ],
+    "cons": [
+     "Game không hơn 9700X"
+    ]
+   },
+   {
+    "id": "r9-9950x3d",
+    "name": "AMD Ryzen 9 9950X3D",
+    "socket": "AM5",
+    "cores": "16 nhân / 32 luồng + 3D V-Cache",
+    "clock": "tối đa 5.7 GHz",
+    "ig": 4,
+    "mem": [
+     "DDR5"
+    ],
+    "heat": 200,
+    "gaming": 100,
+    "multi": 100,
+    "oc": true,
+    "price": 18500000,
+    "pros": [
+     "Vừa vua chơi game vừa vua đa nhân",
+     "Một CPU cho cả game và render"
+    ],
+    "cons": [
+     "Rất đắt",
+     "Cần tản cao cấp và main VRM tốt"
+    ]
+   }
+  ],
+  "mobo": [
+   {
+    "id": "h610",
+    "name": "H610M DDR4 (mATX)",
+    "socket": "LGA1700",
+    "chipset": "H610",
+    "mem": "DDR4",
+    "form": "mATX",
+    "slots": 2,
+    "m2": 1,
+    "vrm": 130,
+    "oc": false,
+    "wifi": false,
+    "g5": false,
+    "price": 1900000,
+    "pros": [
+     "Rẻ nhất cho Intel LGA1700",
+     "Dùng RAM DDR4 giá thấp"
+    ],
+    "cons": [
+     "Chỉ 2 khe RAM, 1 khe M.2",
+     "VRM yếu: không hợp i7/i9"
+    ]
+   },
+   {
+    "id": "b760",
+    "name": "B760M DDR5 WiFi (mATX)",
+    "socket": "LGA1700",
+    "chipset": "B760",
+    "mem": "DDR5",
+    "form": "mATX",
+    "slots": 4,
+    "m2": 2,
+    "vrm": 200,
+    "oc": false,
+    "wifi": true,
+    "g5": false,
+    "price": 3400000,
+    "pros": [
+     "Đủ cổng, có WiFi và Bluetooth",
+     "Hỗ trợ ép xung RAM (XMP)"
+    ],
+    "cons": [
+     "Không ép xung được CPU dòng K"
+    ]
+   },
+   {
+    "id": "z790",
+    "name": "Z790 DDR5 WiFi (ATX)",
+    "socket": "LGA1700",
+    "chipset": "Z790",
+    "mem": "DDR5",
+    "form": "ATX",
+    "slots": 4,
+    "m2": 4,
+    "vrm": 300,
+    "oc": true,
+    "wifi": true,
+    "g5": true,
+    "price": 6500000,
+    "pros": [
+     "VRM khỏe, chạy tốt i9",
+     "Ép xung CPU, 4 khe M.2 (có Gen5)"
+    ],
+    "cons": [
+     "Đắt, dư thừa với CPU tầm trung"
+    ]
+   },
+   {
+    "id": "b860",
+    "name": "B860M WiFi (mATX)",
+    "socket": "LGA1851",
+    "chipset": "B860",
+    "mem": "DDR5",
+    "form": "mATX",
+    "slots": 4,
+    "m2": 2,
+    "vrm": 220,
+    "oc": false,
+    "wifi": true,
+    "g5": false,
+    "price": 4200000,
+    "pros": [
+     "Main phổ thông cho Core Ultra 200S",
+     "Ép xung RAM được"
+    ],
+    "cons": [
+     "Không ép xung CPU",
+     "Đắt hơn main LGA1700 cùng phân khúc"
+    ]
+   },
+   {
+    "id": "z890",
+    "name": "Z890 WiFi 7 (ATX)",
+    "socket": "LGA1851",
+    "chipset": "Z890",
+    "mem": "DDR5",
+    "form": "ATX",
+    "slots": 4,
+    "m2": 4,
+    "vrm": 300,
+    "oc": true,
+    "wifi": true,
+    "g5": true,
+    "price": 7200000,
+    "pros": [
+     "Thunderbolt 4, WiFi 7, M.2 Gen5",
+     "VRM khỏe cho Core Ultra 7/9"
+    ],
+    "cons": [
+     "Đắt"
+    ]
+   },
+   {
+    "id": "b550",
+    "name": "B550M (mATX)",
+    "socket": "AM4",
+    "chipset": "B550",
+    "mem": "DDR4",
+    "form": "mATX",
+    "slots": 4,
+    "m2": 2,
+    "vrm": 150,
+    "oc": true,
+    "wifi": false,
+    "g5": false,
+    "price": 2400000,
+    "pros": [
+     "Rẻ, ép xung được (AMD cho phép trên chipset B)",
+     "PCIe 4.0 cho SSD và VGA"
+    ],
+    "cons": [
+     "Không nâng cấp lên Ryzen 7000/9000 được",
+     "Không có WiFi"
+    ]
+   },
+   {
+    "id": "a620",
+    "name": "A620M (mATX)",
+    "socket": "AM5",
+    "chipset": "A620",
+    "mem": "DDR5",
+    "form": "mATX",
+    "slots": 2,
+    "m2": 1,
+    "vrm": 120,
+    "oc": false,
+    "wifi": false,
+    "g5": false,
+    "price": 2300000,
+    "pros": [
+     "Cách rẻ nhất để lên AM5"
+    ],
+    "cons": [
+     "VRM yếu, không hợp Ryzen 9",
+     "Chỉ 2 khe RAM, không ép xung CPU"
+    ]
+   },
+   {
+    "id": "b650",
+    "name": "B650M WiFi (mATX)",
+    "socket": "AM5",
+    "chipset": "B650",
+    "mem": "DDR5",
+    "form": "mATX",
+    "slots": 4,
+    "m2": 2,
+    "vrm": 230,
+    "oc": true,
+    "wifi": true,
+    "g5": false,
+    "price": 3600000,
+    "pros": [
+     "Lựa chọn phổ biến nhất cho AM5",
+     "Hỗ trợ EXPO và ép xung"
+    ],
+    "cons": [
+     "Hàng tồn kho cũ có thể cần cập nhật BIOS cho Ryzen 9000"
+    ]
+   },
+   {
+    "id": "b650i",
+    "name": "B650I WiFi (Mini-ITX)",
+    "socket": "AM5",
+    "chipset": "B650",
+    "mem": "DDR5",
+    "form": "ITX",
+    "slots": 2,
+    "m2": 2,
+    "vrm": 200,
+    "oc": true,
+    "wifi": true,
+    "g5": false,
+    "price": 5200000,
+    "pros": [
+     "Nhỏ gọn cho case Mini-ITX"
+    ],
+    "cons": [
+     "Đắt hơn mATX cùng chipset",
+     "Chỉ 2 khe RAM, lắp ráp chật chội"
+    ]
+   },
+   {
+    "id": "x870",
+    "name": "X870 WiFi 7 (ATX)",
+    "socket": "AM5",
+    "chipset": "X870",
+    "mem": "DDR5",
+    "form": "ATX",
+    "slots": 4,
+    "m2": 3,
+    "vrm": 320,
+    "oc": true,
+    "wifi": true,
+    "g5": true,
+    "price": 7500000,
+    "pros": [
+     "USB4, PCIe 5.0 cho cả VGA và SSD",
+     "VRM rất khỏe cho Ryzen 9"
+    ],
+    "cons": [
+     "Đắt, dư thừa cho máy phổ thông"
+    ]
+   },
+   {
+    "id": "b760d4",
+    "name": "B760M DDR4 (mATX)",
+    "socket": "LGA1700",
+    "chipset": "B760",
+    "mem": "DDR4",
+    "form": "mATX",
+    "slots": 4,
+    "m2": 2,
+    "vrm": 180,
+    "oc": false,
+    "wifi": false,
+    "g5": false,
+    "price": 2600000,
+    "pros": [
+     "Tận dụng RAM DDR4 giá rẻ",
+     "4 khe RAM, 2 khe M.2"
+    ],
+    "cons": [
+     "Không WiFi",
+     "DDR4 không còn đường nâng cấp"
+    ]
+   },
+   {
+    "id": "b760atx",
+    "name": "B760 DDR5 WiFi (ATX)",
+    "socket": "LGA1700",
+    "chipset": "B760",
+    "mem": "DDR5",
+    "form": "ATX",
+    "slots": 4,
+    "m2": 3,
+    "vrm": 220,
+    "oc": false,
+    "wifi": true,
+    "g5": false,
+    "price": 3900000,
+    "pros": [
+     "Kích thước ATX rộng, nhiều khe",
+     "VRM khá, chạy được i7"
+    ],
+    "cons": [
+     "Không ép xung CPU"
+    ]
+   },
+   {
+    "id": "z790i",
+    "name": "Z790I WiFi (Mini-ITX)",
+    "socket": "LGA1700",
+    "chipset": "Z790",
+    "mem": "DDR5",
+    "form": "ITX",
+    "slots": 2,
+    "m2": 2,
+    "vrm": 240,
+    "oc": true,
+    "wifi": true,
+    "g5": false,
+    "price": 6500000,
+    "pros": [
+     "Main ITX cao cấp cho Intel",
+     "Ép xung CPU được"
+    ],
+    "cons": [
+     "Rất đắt",
+     "Chỉ 2 khe RAM"
+    ]
+   },
+   {
+    "id": "h810",
+    "name": "H810M (mATX)",
+    "socket": "LGA1851",
+    "chipset": "H810",
+    "mem": "DDR5",
+    "form": "mATX",
+    "slots": 2,
+    "m2": 1,
+    "vrm": 140,
+    "oc": false,
+    "wifi": false,
+    "g5": false,
+    "price": 2900000,
+    "pros": [
+     "Main rẻ nhất cho Core Ultra"
+    ],
+    "cons": [
+     "Chỉ 2 khe RAM, 1 khe M.2",
+     "VRM yếu, không hợp Ultra 7/9"
+    ]
+   },
+   {
+    "id": "b860atx",
+    "name": "B860 WiFi (ATX)",
+    "socket": "LGA1851",
+    "chipset": "B860",
+    "mem": "DDR5",
+    "form": "ATX",
+    "slots": 4,
+    "m2": 3,
+    "vrm": 240,
+    "oc": false,
+    "wifi": true,
+    "g5": false,
+    "price": 4800000,
+    "pros": [
+     "ATX đủ cổng cho Core Ultra 200S",
+     "3 khe M.2"
+    ],
+    "cons": [
+     "Không ép xung CPU"
+    ]
+   },
+   {
+    "id": "a520",
+    "name": "A520M (mATX)",
+    "socket": "AM4",
+    "chipset": "A520",
+    "mem": "DDR4",
+    "form": "mATX",
+    "slots": 2,
+    "m2": 1,
+    "vrm": 100,
+    "oc": false,
+    "wifi": false,
+    "g5": false,
+    "price": 1600000,
+    "pros": [
+     "Main AM4 rẻ nhất"
+    ],
+    "cons": [
+     "VRM yếu, chỉ hợp Ryzen 5",
+     "Không ép xung, chỉ 2 khe RAM"
+    ]
+   },
+   {
+    "id": "b550atx",
+    "name": "B550 WiFi (ATX)",
+    "socket": "AM4",
+    "chipset": "B550",
+    "mem": "DDR4",
+    "form": "ATX",
+    "slots": 4,
+    "m2": 2,
+    "vrm": 180,
+    "oc": true,
+    "wifi": true,
+    "g5": false,
+    "price": 3000000,
+    "pros": [
+     "ATX đầy đủ, có WiFi",
+     "Chạy tốt Ryzen 7 5700X3D"
+    ],
+    "cons": [
+     "Nền tảng cũ"
+    ]
+   },
+   {
+    "id": "x570",
+    "name": "X570 (ATX)",
+    "socket": "AM4",
+    "chipset": "X570",
+    "mem": "DDR4",
+    "form": "ATX",
+    "slots": 4,
+    "m2": 3,
+    "vrm": 250,
+    "oc": true,
+    "wifi": true,
+    "g5": false,
+    "price": 4500000,
+    "pros": [
+     "Cao cấp nhất cho AM4, nhiều làn PCIe 4.0"
+    ],
+    "cons": [
+     "Đắt cho một nền tảng đã hết đời",
+     "Một số mẫu có quạt chipset nhỏ hơi ồn"
+    ]
+   },
+   {
+    "id": "b650atx",
+    "name": "B650 WiFi (ATX)",
+    "socket": "AM5",
+    "chipset": "B650",
+    "mem": "DDR5",
+    "form": "ATX",
+    "slots": 4,
+    "m2": 3,
+    "vrm": 250,
+    "oc": true,
+    "wifi": true,
+    "g5": false,
+    "price": 4300000,
+    "pros": [
+     "ATX rộng rãi, VRM tốt",
+     "3 khe M.2"
+    ],
+    "cons": [
+     "Không có PCIe 5.0 cho VGA"
+    ]
+   },
+   {
+    "id": "b850m",
+    "name": "B850M WiFi (mATX)",
+    "socket": "AM5",
+    "chipset": "B850",
+    "mem": "DDR5",
+    "form": "mATX",
+    "slots": 4,
+    "m2": 3,
+    "vrm": 250,
+    "oc": true,
+    "wifi": true,
+    "g5": true,
+    "price": 4500000,
+    "pros": [
+     "Có M.2 Gen5, BIOS sẵn cho Ryzen 9000",
+     "VRM tốt trong tầm giá"
+    ],
+    "cons": [
+     "Đắt hơn B650M chút ít"
+    ]
+   },
+   {
+    "id": "x870e",
+    "name": "X870E WiFi 7 (ATX)",
+    "socket": "AM5",
+    "chipset": "X870E",
+    "mem": "DDR5",
+    "form": "ATX",
+    "slots": 4,
+    "m2": 4,
+    "vrm": 400,
+    "oc": true,
+    "wifi": true,
+    "g5": true,
+    "price": 11000000,
+    "pros": [
+     "Cao cấp nhất AM5: VRM cực khỏe, nhiều M.2 Gen5",
+     "USB4, LAN 5G"
+    ],
+    "cons": [
+     "Rất đắt, dư thừa với đa số người dùng"
+    ]
+   }
+  ],
+  "ram": [
+   {
+    "id": "d4-8x1",
+    "name": "8GB (1×8GB) DDR4-3200 CL16",
+    "type": "DDR4",
+    "size": 8,
+    "sticks": 1,
+    "speed": 3200,
+    "cl": "CL16",
+    "price": 550000,
+    "pros": [
+     "Rẻ nhất"
+    ],
+    "cons": [
+     "1 thanh chạy kênh đơn: mất 10–20% hiệu năng",
+     "8GB không đủ cho Windows 11 + trình duyệt + game"
+    ]
+   },
+   {
+    "id": "d4-16",
+    "name": "16GB (2×8GB) DDR4-3200 CL16",
+    "type": "DDR4",
+    "size": 16,
+    "sticks": 2,
+    "speed": 3200,
+    "cl": "CL16",
+    "price": 950000,
+    "pros": [
+     "Kênh đôi, đủ cho văn phòng và game phổ thông",
+     "Giá rẻ"
+    ],
+    "cons": [
+     "Chỉ dùng cho main DDR4"
+    ]
+   },
+   {
+    "id": "d4-32",
+    "name": "32GB (2×16GB) DDR4-3600 CL18",
+    "type": "DDR4",
+    "size": 32,
+    "sticks": 2,
+    "speed": 3600,
+    "cl": "CL18",
+    "price": 1800000,
+    "pros": [
+     "Dung lượng thoải mái, bus 3600 hợp Ryzen AM4"
+    ],
+    "cons": [
+     "DDR4 đang dần bị thay thế"
+    ]
+   },
+   {
+    "id": "d5-16",
+    "name": "16GB (2×8GB) DDR5-5600 CL40",
+    "type": "DDR5",
+    "size": 16,
+    "sticks": 2,
+    "speed": 5600,
+    "cl": "CL40",
+    "price": 1900000,
+    "pros": [
+     "Mức DDR5 khởi điểm, kênh đôi"
+    ],
+    "cons": [
+     "16GB sẽ chật khi chơi game AAA kèm stream",
+     "CL40 độ trễ cao"
+    ]
+   },
+   {
+    "id": "d5-32x1",
+    "name": "32GB (1×32GB) DDR5-5600 CL46",
+    "type": "DDR5",
+    "size": 32,
+    "sticks": 1,
+    "speed": 5600,
+    "cl": "CL46",
+    "price": 3000000,
+    "pros": [
+     "Còn trống khe để nâng cấp sau"
+    ],
+    "cons": [
+     "1 thanh = kênh đơn, băng thông giảm một nửa",
+     "Độ trễ cao"
+    ]
+   },
+   {
+    "id": "d5-32",
+    "name": "32GB (2×16GB) DDR5-6000 CL30",
+    "type": "DDR5",
+    "size": 32,
+    "sticks": 2,
+    "speed": 6000,
+    "cl": "CL30",
+    "price": 3400000,
+    "pros": [
+     "\"Điểm ngọt\" cho Ryzen AM5 và gaming",
+     "Bus 6000, độ trễ thấp CL30"
+    ],
+    "cons": [
+     "Đắt hơn DDR4 khá nhiều"
+    ]
+   },
+   {
+    "id": "d5-64",
+    "name": "64GB (2×32GB) DDR5-6000 CL30",
+    "type": "DDR5",
+    "size": 64,
+    "sticks": 2,
+    "speed": 6000,
+    "cl": "CL30",
+    "price": 6500000,
+    "pros": [
+     "Thoải mái dựng phim 4K, render, máy ảo"
+    ],
+    "cons": [
+     "Dư thừa nếu chỉ chơi game"
+    ]
+   },
+   {
+    "id": "d4-16x1",
+    "name": "16GB (1×16GB) DDR4-3200 CL16",
+    "type": "DDR4",
+    "size": 16,
+    "sticks": 1,
+    "speed": 3200,
+    "cl": "CL16",
+    "price": 900000,
+    "pros": [
+     "Còn trống khe để mua thêm sau"
+    ],
+    "cons": [
+     "1 thanh chạy kênh đơn",
+     "Thanh mua sau có thể khác lô, khó chạy ổn định"
+    ]
+   },
+   {
+    "id": "d4-64",
+    "name": "64GB (2×32GB) DDR4-3200 CL16",
+    "type": "DDR4",
+    "size": 64,
+    "sticks": 2,
+    "speed": 3200,
+    "cl": "CL16",
+    "price": 3400000,
+    "pros": [
+     "64GB giá rẻ cho máy làm việc AM4"
+    ],
+    "cons": [
+     "Băng thông thấp hơn DDR5"
+    ]
+   },
+   {
+    "id": "d5-8x1",
+    "name": "8GB (1×8GB) DDR5-5600 CL46",
+    "type": "DDR5",
+    "size": 8,
+    "sticks": 1,
+    "speed": 5600,
+    "cl": "CL46",
+    "price": 1000000,
+    "pros": [
+     "Rẻ nhất để máy DDR5 chạy được"
+    ],
+    "cons": [
+     "8GB và kênh đơn: thiếu hụt nặng",
+     "Đừng mua cho máy mới"
+    ]
+   },
+   {
+    "id": "d5-32-56",
+    "name": "32GB (2×16GB) DDR5-5600 CL40",
+    "type": "DDR5",
+    "size": 32,
+    "sticks": 2,
+    "speed": 5600,
+    "cl": "CL40",
+    "price": 2900000,
+    "pros": [
+     "32GB kênh đôi giá mềm"
+    ],
+    "cons": [
+     "Độ trễ cao hơn kit 6000 CL30"
+    ]
+   },
+   {
+    "id": "d5-32-64",
+    "name": "32GB (2×16GB) DDR5-6400 CL32 RGB",
+    "type": "DDR5",
+    "size": 32,
+    "sticks": 2,
+    "speed": 6400,
+    "cl": "CL32",
+    "price": 3900000,
+    "pros": [
+     "Bus cao, hợp Intel Core Ultra",
+     "Có đèn RGB"
+    ],
+    "cons": [
+     "Ryzen AM5 ít hưởng lợi so với 6000 CL30",
+     "Tản RGB cao, có thể cấn tản tháp đôi"
+    ]
+   },
+   {
+    "id": "d5-48",
+    "name": "48GB (2×24GB) DDR5-6000 CL30",
+    "type": "DDR5",
+    "size": 48,
+    "sticks": 2,
+    "speed": 6000,
+    "cl": "CL30",
+    "price": 4900000,
+    "pros": [
+     "Dung lượng \"giữa\": dư cho game + stream + dựng phim nhẹ"
+    ],
+    "cons": [
+     "Ít mẫu mã hơn 32/64GB"
+    ]
+   },
+   {
+    "id": "d5-96",
+    "name": "96GB (2×48GB) DDR5-5600 CL40",
+    "type": "DDR5",
+    "size": 96,
+    "sticks": 2,
+    "speed": 5600,
+    "cl": "CL40",
+    "price": 9500000,
+    "pros": [
+     "Rất nhiều RAM chỉ với 2 thanh: chạy AI cục bộ, máy ảo"
+    ],
+    "cons": [
+     "Đắt, bus thấp hơn"
+    ]
+   },
+   {
+    "id": "d5-128",
+    "name": "128GB (4×32GB) DDR5-5200 CL40",
+    "type": "DDR5",
+    "size": 128,
+    "sticks": 4,
+    "speed": 5200,
+    "cl": "CL40",
+    "price": 13000000,
+    "pros": [
+     "Dung lượng khổng lồ cho render, mô phỏng"
+    ],
+    "cons": [
+     "4 thanh DDR5: thường phải hạ bus mới ổn định",
+     "Cần main 4 khe, khởi động lần đầu rất lâu"
+    ]
+   }
+  ],
+  "gpu": [
+   {
+    "id": "none",
+    "name": "Không dùng VGA rời (dùng iGPU)",
+    "score": 0,
+    "vram": 0,
+    "tdp": 0,
+    "len": 0,
+    "pin8": 0,
+    "hpwr": false,
+    "price": 0,
+    "pros": [
+     "Tiết kiệm tiền, điện và tiếng ồn"
+    ],
+    "cons": [
+     "CPU phải có iGPU",
+     "Chỉ hợp văn phòng, xem phim, game rất nhẹ"
+    ]
+   },
+   {
+    "id": "b580",
+    "name": "Intel Arc B580 12GB",
+    "score": 52,
+    "vram": 12,
+    "tdp": 190,
+    "len": 272,
+    "pin8": 1,
+    "hpwr": false,
+    "price": 7200000,
+    "pros": [
+     "Rẻ mà có 12GB VRAM",
+     "Mã hóa AV1 tốt cho stream"
+    ],
+    "cons": [
+     "Bắt buộc bật Resizable BAR trong BIOS",
+     "Mất hiệu năng khi ghép CPU yếu; driver game cũ chưa tối ưu"
+    ]
+   },
+   {
+    "id": "5060",
+    "name": "NVIDIA GeForce RTX 5060 8GB",
+    "score": 55,
+    "vram": 8,
+    "tdp": 145,
+    "len": 240,
+    "pin8": 1,
+    "hpwr": false,
+    "price": 8500000,
+    "pros": [
+     "Mát, tiết kiệm điện",
+     "DLSS 4 với Multi Frame Generation"
+    ],
+    "cons": [
+     "Chỉ 8GB VRAM: hạn chế ở 2K và game mới"
+    ]
+   },
+   {
+    "id": "9060xt",
+    "name": "AMD Radeon RX 9060 XT 16GB",
+    "score": 62,
+    "vram": 16,
+    "tdp": 160,
+    "len": 260,
+    "pin8": 1,
+    "hpwr": false,
+    "price": 10200000,
+    "pros": [
+     "16GB VRAM trong tầm giá",
+     "FSR 4 cải thiện chất lượng nâng cấp ảnh"
+    ],
+    "cons": [
+     "Ray tracing yếu hơn RTX cùng tầm",
+     "Ít phần mềm AI/render tối ưu hơn NVIDIA"
+    ]
+   },
+   {
+    "id": "5060ti",
+    "name": "NVIDIA GeForce RTX 5060 Ti 16GB",
+    "score": 66,
+    "vram": 16,
+    "tdp": 180,
+    "len": 250,
+    "pin8": 1,
+    "hpwr": false,
+    "price": 12800000,
+    "pros": [
+     "16GB VRAM, DLSS 4",
+     "CUDA tăng tốc dựng phim, render, AI"
+    ],
+    "cons": [
+     "Giao tiếp PCIe 5.0 x8: trên main PCIe 3.0 cũ bị giảm hiệu năng"
+    ]
+   },
+   {
+    "id": "5070",
+    "name": "NVIDIA GeForce RTX 5070 12GB",
+    "score": 78,
+    "vram": 12,
+    "tdp": 250,
+    "len": 300,
+    "pin8": 0,
+    "hpwr": true,
+    "price": 16500000,
+    "pros": [
+     "Mạnh cho game 2K",
+     "NVENC tốt cho stream"
+    ],
+    "cons": [
+     "12GB VRAM vừa đủ, game tương lai có thể thiếu",
+     "Đầu cắm 12V-2x6 (16-pin) phải cắm chặt hết cỡ"
+    ]
+   },
+   {
+    "id": "9070xt",
+    "name": "AMD Radeon RX 9070 XT 16GB",
+    "score": 88,
+    "vram": 16,
+    "tdp": 304,
+    "len": 320,
+    "pin8": 2,
+    "hpwr": false,
+    "price": 18800000,
+    "pros": [
+     "Hiệu năng/giá rất tốt ở 2K",
+     "16GB VRAM, dùng đầu 8-pin quen thuộc"
+    ],
+    "cons": [
+     "Ngốn điện khoảng 300W",
+     "Ray tracing và phần mềm AI kém NVIDIA"
+    ]
+   },
+   {
+    "id": "5070ti",
+    "name": "NVIDIA GeForce RTX 5070 Ti 16GB",
+    "score": 92,
+    "vram": 16,
+    "tdp": 300,
+    "len": 320,
+    "pin8": 0,
+    "hpwr": true,
+    "price": 23500000,
+    "pros": [
+     "Mạnh ở 2K, chơi được 4K với DLSS",
+     "16GB VRAM, ray tracing tốt"
+    ],
+    "cons": [
+     "Giá cao",
+     "Cần nguồn ≥ 750W chất lượng"
+    ]
+   },
+   {
+    "id": "5080",
+    "name": "NVIDIA GeForce RTX 5080 16GB",
+    "score": 105,
+    "vram": 16,
+    "tdp": 360,
+    "len": 335,
+    "pin8": 0,
+    "hpwr": true,
+    "price": 32000000,
+    "pros": [
+     "Chơi 4K mượt với DLSS",
+     "Rất mạnh cho render GPU"
+    ],
+    "cons": [
+     "Đắt; VRAM 16GB chỉ bằng 5070 Ti"
+    ]
+   },
+   {
+    "id": "5090",
+    "name": "NVIDIA GeForce RTX 5090 32GB",
+    "score": 140,
+    "vram": 32,
+    "tdp": 575,
+    "len": 350,
+    "pin8": 0,
+    "hpwr": true,
+    "price": 70000000,
+    "pros": [
+     "Mạnh nhất cho game 4K, AI, render",
+     "32GB VRAM"
+    ],
+    "cons": [
+     "Cực đắt, 575W: cần nguồn ≥ 1000W ATX 3.1",
+     "To và nặng, cần giá đỡ chống võng"
+    ]
+   },
+   {
+    "id": "3050",
+    "name": "NVIDIA GeForce RTX 3050 6GB",
+    "score": 30,
+    "vram": 6,
+    "tdp": 70,
+    "len": 200,
+    "pin8": 0,
+    "hpwr": false,
+    "price": 4800000,
+    "pros": [
+     "Không cần dây nguồn phụ (lấy 75W từ khe PCIe)",
+     "Nhỏ gọn, hợp case văn phòng"
+    ],
+    "cons": [
+     "Yếu: chỉ hợp game eSports",
+     "6GB VRAM"
+    ]
+   },
+   {
+    "id": "7600",
+    "name": "AMD Radeon RX 7600 8GB",
+    "score": 44,
+    "vram": 8,
+    "tdp": 165,
+    "len": 240,
+    "pin8": 1,
+    "hpwr": false,
+    "price": 6500000,
+    "pros": [
+     "Rẻ, chơi tốt 1080p"
+    ],
+    "cons": [
+     "Thế hệ cũ, không có FSR 4",
+     "8GB VRAM"
+    ]
+   },
+   {
+    "id": "b570",
+    "name": "Intel Arc B570 10GB",
+    "score": 45,
+    "vram": 10,
+    "tdp": 150,
+    "len": 250,
+    "pin8": 1,
+    "hpwr": false,
+    "price": 5900000,
+    "pros": [
+     "Rẻ, 10GB VRAM",
+     "Mã hóa AV1"
+    ],
+    "cons": [
+     "Cần bật Resizable BAR",
+     "Driver kém ổn định với game cũ"
+    ]
+   },
+   {
+    "id": "4060",
+    "name": "NVIDIA GeForce RTX 4060 8GB",
+    "score": 50,
+    "vram": 8,
+    "tdp": 115,
+    "len": 240,
+    "pin8": 1,
+    "hpwr": false,
+    "price": 7600000,
+    "pros": [
+     "Cực tiết kiệm điện",
+     "Có DLSS 3 Frame Generation"
+    ],
+    "cons": [
+     "Đời trước, chỉ hơn 5060 về giá",
+     "8GB VRAM"
+    ]
+   },
+   {
+    "id": "9060xt8",
+    "name": "AMD Radeon RX 9060 XT 8GB",
+    "score": 57,
+    "vram": 8,
+    "tdp": 160,
+    "len": 240,
+    "pin8": 1,
+    "hpwr": false,
+    "price": 8600000,
+    "pros": [
+     "Rẻ hơn bản 16GB"
+    ],
+    "cons": [
+     "Cùng chip nhưng 8GB VRAM: tụt mạnh ở 2K và game mới"
+    ]
+   },
+   {
+    "id": "5060ti8",
+    "name": "NVIDIA GeForce RTX 5060 Ti 8GB",
+    "score": 60,
+    "vram": 8,
+    "tdp": 180,
+    "len": 250,
+    "pin8": 1,
+    "hpwr": false,
+    "price": 10800000,
+    "pros": [
+     "Rẻ hơn bản 16GB khoảng 2 triệu"
+    ],
+    "cons": [
+     "8GB VRAM là \"bẫy\": cùng chip nhưng thua bản 16GB rõ ở 2K"
+    ]
+   },
+   {
+    "id": "9070",
+    "name": "AMD Radeon RX 9070 16GB",
+    "score": 80,
+    "vram": 16,
+    "tdp": 220,
+    "len": 300,
+    "pin8": 2,
+    "hpwr": false,
+    "price": 15500000,
+    "pros": [
+     "Mát và tiết kiệm điện hơn 9070 XT",
+     "16GB VRAM, mạnh hơn RTX 5070 ở raster"
+    ],
+    "cons": [
+     "Chênh giá với 9070 XT không nhiều"
+    ]
+   },
+   {
+    "id": "7900xtx",
+    "name": "AMD Radeon RX 7900 XTX 24GB",
+    "score": 98,
+    "vram": 24,
+    "tdp": 355,
+    "len": 330,
+    "pin8": 2,
+    "hpwr": false,
+    "price": 26000000,
+    "pros": [
+     "24GB VRAM: hợp AI, dựng phim độ phân giải cao",
+     "Raster mạnh ngang RTX 5070 Ti–5080"
+    ],
+    "cons": [
+     "Đời cũ, không FSR 4, ray tracing yếu",
+     "Ngốn điện, to nặng"
+    ]
+   }
+  ],
+  "storage": [
+   {
+    "id": "hdd1",
+    "name": "HDD 1TB 7200rpm",
+    "kind": "hdd",
+    "size": 1000,
+    "read": 200,
+    "price": 1200000,
+    "pros": [
+     "Giá mỗi GB rẻ, hợp lưu ảnh, phim"
+    ],
+    "cons": [
+     "Rất chậm: khởi động Windows 40–60 giây",
+     "Có đĩa quay, sợ va đập"
+    ]
+   },
+   {
+    "id": "sata512",
+    "name": "SSD SATA 2.5\" 512GB",
+    "kind": "sata",
+    "size": 512,
+    "read": 550,
+    "price": 900000,
+    "pros": [
+     "Nhanh gấp ~3 lần HDD, lắp được cả máy cũ"
+    ],
+    "cons": [
+     "Giới hạn 550MB/s",
+     "Cần thêm cáp dữ liệu và cáp nguồn SATA"
+    ]
+   },
+   {
+    "id": "g3-512",
+    "name": "SSD NVMe Gen3 512GB (DRAM-less)",
+    "kind": "nvme",
+    "size": 512,
+    "read": 3500,
+    "price": 950000,
+    "pros": [
+     "Rẻ, nhanh gấp 6 lần SSD SATA"
+    ],
+    "cons": [
+     "Không có DRAM cache: chậm dần khi chép file lớn",
+     "512GB đầy rất nhanh khi cài game"
+    ]
+   },
+   {
+    "id": "g4-1t",
+    "name": "SSD NVMe Gen4 1TB TLC",
+    "kind": "nvme",
+    "size": 1000,
+    "read": 7000,
+    "price": 1900000,
+    "pros": [
+     "\"Điểm ngọt\" giá/hiệu năng",
+     "Chip nhớ TLC bền"
+    ],
+    "cons": [
+     "1TB chỉ chứa được khoảng 6–8 game AAA"
+    ]
+   },
+   {
+    "id": "g4-2t",
+    "name": "SSD NVMe Gen4 2TB TLC",
+    "kind": "nvme",
+    "size": 2000,
+    "read": 7000,
+    "price": 3500000,
+    "pros": [
+     "Dung lượng lớn, bền, ổn định khi ghi file dài"
+    ],
+    "cons": [
+     "Đắt hơn bản QLC"
+    ]
+   },
+   {
+    "id": "g4-2tq",
+    "name": "SSD NVMe Gen4 2TB QLC",
+    "kind": "nvme",
+    "size": 2000,
+    "read": 5000,
+    "price": 2700000,
+    "pros": [
+     "2TB giá mềm"
+    ],
+    "cons": [
+     "QLC: tốc độ ghi tụt mạnh khi hết bộ đệm",
+     "Độ bền (TBW) thấp hơn TLC"
+    ]
+   },
+   {
+    "id": "g5-2t",
+    "name": "SSD NVMe Gen5 2TB",
+    "kind": "nvme",
+    "size": 2000,
+    "read": 14000,
+    "gen5": true,
+    "price": 6200000,
+    "pros": [
+     "Nhanh nhất: tới 14.000MB/s",
+     "Hợp chép video RAW dung lượng lớn"
+    ],
+    "cons": [
+     "Rất nóng, bắt buộc có tản nhiệt",
+     "Chơi game hầu như không nhanh hơn Gen4"
+    ]
+   },
+   {
+    "id": "hdd2",
+    "name": "HDD 2TB 7200rpm",
+    "kind": "hdd",
+    "size": 2000,
+    "read": 220,
+    "price": 1600000,
+    "pros": [
+     "Lưu trữ phim ảnh giá rẻ"
+    ],
+    "cons": [
+     "Chậm, ồn, sợ va đập"
+    ]
+   },
+   {
+    "id": "hdd4",
+    "name": "HDD 4TB NAS (CMR)",
+    "kind": "hdd",
+    "size": 4000,
+    "read": 210,
+    "price": 2900000,
+    "pros": [
+     "Bền, chạy 24/7, hợp kho lưu trữ dự án"
+    ],
+    "cons": [
+     "Không dùng làm ổ cài Windows"
+    ]
+   },
+   {
+    "id": "sata1t",
+    "name": "SSD SATA 2.5\" 1TB",
+    "kind": "sata",
+    "size": 1000,
+    "read": 560,
+    "price": 1600000,
+    "pros": [
+     "Hợp nâng cấp máy cũ không có khe M.2"
+    ],
+    "cons": [
+     "Giá gần bằng NVMe Gen4 mà chậm hơn 12 lần"
+    ]
+   },
+   {
+    "id": "g3-1t",
+    "name": "SSD NVMe Gen3 1TB (DRAM-less)",
+    "kind": "nvme",
+    "size": 1000,
+    "read": 3300,
+    "price": 1500000,
+    "pros": [
+     "1TB giá rẻ"
+    ],
+    "cons": [
+     "Chậm dần khi chép file lớn"
+    ]
+   },
+   {
+    "id": "g4-512",
+    "name": "SSD NVMe Gen4 512GB TLC",
+    "kind": "nvme",
+    "size": 512,
+    "read": 5000,
+    "price": 1200000,
+    "pros": [
+     "Nhanh, bền"
+    ],
+    "cons": [
+     "512GB quá nhỏ cho game hiện nay"
+    ]
+   },
+   {
+    "id": "g4-1t-hmb",
+    "name": "SSD NVMe Gen4 1TB (DRAM-less, HMB)",
+    "kind": "nvme",
+    "size": 1000,
+    "read": 5000,
+    "price": 1500000,
+    "pros": [
+     "Mát, tiết kiệm điện, giá tốt",
+     "Dùng HMB mượn RAM hệ thống làm bộ đệm"
+    ],
+    "cons": [
+     "Ghi file dài kém ổ có DRAM"
+    ]
+   },
+   {
+    "id": "g4-4t",
+    "name": "SSD NVMe Gen4 4TB TLC",
+    "kind": "nvme",
+    "size": 4000,
+    "read": 7000,
+    "price": 7000000,
+    "pros": [
+     "Một ổ chứa cả thư viện game hoặc dự án video"
+    ],
+    "cons": [
+     "Đắt"
+    ]
+   },
+   {
+    "id": "g5-1t",
+    "name": "SSD NVMe Gen5 1TB",
+    "kind": "nvme",
+    "size": 1000,
+    "read": 12000,
+    "gen5": true,
+    "price": 3600000,
+    "pros": [
+     "Tốc độ Gen5 giá dễ tiếp cận hơn"
+    ],
+    "cons": [
+     "Nóng, cần tản",
+     "Không nhanh hơn Gen4 khi chơi game"
+    ]
+   }
+  ],
+  "cooler": [
+   {
+    "id": "basic",
+    "name": "Tản khí cơ bản (2 ống đồng)",
+    "type": "air",
+    "cap": 100,
+    "height": 130,
+    "price": 250000,
+    "pros": [
+     "Rẻ, đủ cho CPU khoảng 65W"
+    ],
+    "cons": [
+     "Ồn và nóng với CPU mạnh"
+    ]
+   },
+   {
+    "id": "lp",
+    "name": "Tản khí low-profile (cao 47mm)",
+    "type": "air",
+    "cap": 95,
+    "height": 47,
+    "price": 900000,
+    "pros": [
+     "Vừa case Mini-ITX siêu nhỏ"
+    ],
+    "cons": [
+     "Chỉ hợp CPU tiết kiệm điện"
+    ]
+   },
+   {
+    "id": "tower",
+    "name": "Tản khí tháp 4 ống đồng (quạt 120mm)",
+    "type": "air",
+    "cap": 190,
+    "height": 155,
+    "price": 650000,
+    "pros": [
+     "Ngon – bổ – rẻ, gần như không hỏng"
+    ],
+    "cons": [
+     "Cao 155mm: kiểm tra chiều cao tối đa của case"
+    ]
+   },
+   {
+    "id": "dual",
+    "name": "Tản khí tháp đôi 2 quạt",
+    "type": "air",
+    "cap": 260,
+    "height": 165,
+    "price": 1700000,
+    "pros": [
+     "Mát ngang AIO 240, bền, không lo rò nước"
+    ],
+    "cons": [
+     "To nặng, có thể cấn RAM có tản cao"
+    ]
+   },
+   {
+    "id": "aio240",
+    "name": "Tản nước AIO 240mm",
+    "type": "aio",
+    "cap": 250,
+    "rad": 240,
+    "price": 2100000,
+    "pros": [
+     "Gọn quanh socket, nhìn đẹp"
+    ],
+    "cons": [
+     "Bơm có thể ồn hoặc hỏng sau 5–7 năm",
+     "Case phải hỗ trợ radiator 240mm"
+    ]
+   },
+   {
+    "id": "aio360",
+    "name": "Tản nước AIO 360mm",
+    "type": "aio",
+    "cap": 330,
+    "rad": 360,
+    "price": 3200000,
+    "pros": [
+     "Mát nhất, hợp i9 / Ryzen 9"
+    ],
+    "cons": [
+     "Đắt; case phải hỗ trợ radiator 360mm"
+    ]
+   },
+   {
+    "id": "box",
+    "name": "Tản box dạng nấm (loại kèm hộp CPU)",
+    "type": "air",
+    "cap": 80,
+    "height": 58,
+    "price": 150000,
+    "pros": [
+     "Thấp, rẻ, vừa mọi case"
+    ],
+    "cons": [
+     "Chỉ hợp CPU 65W, ồn khi tải nặng"
+    ]
+   },
+   {
+    "id": "lp70",
+    "name": "Tản khí low-profile cao 68mm",
+    "type": "air",
+    "cap": 130,
+    "height": 68,
+    "price": 1200000,
+    "pros": [
+     "Vừa case Mini-ITX, chịu được CPU tầm trung"
+    ],
+    "cons": [
+     "Đắt so với sức tản"
+    ]
+   },
+   {
+    "id": "tower6",
+    "name": "Tản khí tháp 6 ống đồng (quạt 120mm)",
+    "type": "air",
+    "cap": 220,
+    "height": 158,
+    "price": 1100000,
+    "pros": [
+     "Mạnh gần bằng tháp đôi mà gọn hơn",
+     "Không cấn RAM"
+    ],
+    "cons": [
+     "Ồn hơn tháp đôi khi tải nặng"
+    ]
+   },
+   {
+    "id": "aio120",
+    "name": "Tản nước AIO 120mm",
+    "type": "aio",
+    "cap": 160,
+    "rad": 120,
+    "price": 1300000,
+    "pros": [
+     "Lắp được case nhỏ chỉ có chỗ quạt sau"
+    ],
+    "cons": [
+     "Không mát hơn tản tháp cùng giá, có bơm có thể hỏng"
+    ]
+   },
+   {
+    "id": "aio280",
+    "name": "Tản nước AIO 280mm",
+    "type": "aio",
+    "cap": 290,
+    "rad": 280,
+    "price": 2600000,
+    "pros": [
+     "Quạt 140mm to, quay chậm nên êm",
+     "Mát gần bằng AIO 360"
+    ],
+    "cons": [
+     "Không phải case nào cũng hỗ trợ 280mm"
+    ]
+   },
+   {
+    "id": "aio360lcd",
+    "name": "Tản nước AIO 360mm có màn hình LCD",
+    "type": "aio",
+    "cap": 340,
+    "rad": 360,
+    "price": 5500000,
+    "pros": [
+     "Mát nhất, có màn hình hiển thị nhiệt độ/ảnh"
+    ],
+    "cons": [
+     "Rất đắt, phần lớn tiền trả cho màn hình"
+    ]
+   }
+  ],
+  "psu": [
+   {
+    "id": "noname",
+    "name": "Nguồn \"500W\" không thương hiệu",
+    "watt": 500,
+    "real": 300,
+    "eff": "Không chứng nhận",
+    "tier": "D",
+    "atx3": false,
+    "modular": false,
+    "pin8": 1,
+    "price": 450000,
+    "pros": [
+     "Rẻ"
+    ],
+    "cons": [
+     "Công suất thực thấp hơn nhãn rất nhiều",
+     "Thiếu mạch bảo vệ: có thể cháy, kéo theo hỏng main và VGA"
+    ]
+   },
+   {
+    "id": "550b",
+    "name": "550W 80 Plus Bronze",
+    "watt": 550,
+    "real": 550,
+    "eff": "80 Plus Bronze",
+    "tier": "B",
+    "atx3": false,
+    "modular": false,
+    "pin8": 2,
+    "price": 1200000,
+    "pros": [
+     "Đủ cho máy văn phòng, gaming tầm thấp"
+    ],
+    "cons": [
+     "Dây liền (non-modular), khó đi dây gọn"
+    ]
+   },
+   {
+    "id": "650b",
+    "name": "650W 80 Plus Bronze",
+    "watt": 650,
+    "real": 650,
+    "eff": "80 Plus Bronze",
+    "tier": "B",
+    "atx3": false,
+    "modular": false,
+    "pin8": 2,
+    "price": 1500000,
+    "pros": [
+     "Đủ cho VGA tầm trung"
+    ],
+    "cons": [
+     "Không có dây 12V-2x6 zin"
+    ]
+   },
+   {
+    "id": "750g",
+    "name": "750W 80 Plus Gold ATX 3.1",
+    "watt": 750,
+    "real": 750,
+    "eff": "80 Plus Gold",
+    "tier": "A",
+    "atx3": true,
+    "modular": true,
+    "pin8": 3,
+    "price": 2500000,
+    "pros": [
+     "Chất lượng cao, có dây 12V-2x6",
+     "Full modular, đi dây gọn"
+    ],
+    "cons": [
+     "Đắt hơn Bronze"
+    ]
+   },
+   {
+    "id": "850g",
+    "name": "850W 80 Plus Gold ATX 3.1",
+    "watt": 850,
+    "real": 850,
+    "eff": "80 Plus Gold",
+    "tier": "A",
+    "atx3": true,
+    "modular": true,
+    "pin8": 4,
+    "price": 3100000,
+    "pros": [
+     "Dư sức cho RTX 5070 Ti / RX 9070 XT",
+     "Quạt êm, ít khi phải quay ở tải nhẹ"
+    ],
+    "cons": []
+   },
+   {
+    "id": "1000g",
+    "name": "1000W 80 Plus Gold ATX 3.1",
+    "watt": 1000,
+    "real": 1000,
+    "eff": "80 Plus Gold",
+    "tier": "A",
+    "atx3": true,
+    "modular": true,
+    "pin8": 4,
+    "price": 4200000,
+    "pros": [
+     "Đủ cho RTX 5090 với CPU tầm trung"
+    ],
+    "cons": [
+     "Dư thừa cho máy phổ thông"
+    ]
+   },
+   {
+    "id": "1200p",
+    "name": "1200W 80 Plus Platinum ATX 3.1",
+    "watt": 1200,
+    "real": 1200,
+    "eff": "80 Plus Platinum",
+    "tier": "A",
+    "atx3": true,
+    "modular": true,
+    "pin8": 6,
+    "price": 6800000,
+    "pros": [
+     "Hiệu suất cao, dư cho mọi cấu hình đơn VGA"
+    ],
+    "cons": [
+     "Rất đắt"
+    ]
+   },
+   {
+    "id": "450w",
+    "name": "450W 80 Plus (White)",
+    "watt": 450,
+    "real": 450,
+    "eff": "80 Plus White",
+    "tier": "C",
+    "atx3": false,
+    "modular": false,
+    "pin8": 1,
+    "price": 900000,
+    "pros": [
+     "Đủ cho máy văn phòng không VGA hoặc VGA nhỏ"
+    ],
+    "cons": [
+     "Hiệu suất thấp, linh kiện bình dân",
+     "Không đủ cho VGA tầm trung"
+    ]
+   },
+   {
+    "id": "650gold",
+    "name": "650W 80 Plus Gold ATX 3.1",
+    "watt": 650,
+    "real": 650,
+    "eff": "80 Plus Gold",
+    "tier": "A",
+    "atx3": true,
+    "modular": true,
+    "pin8": 2,
+    "price": 2000000,
+    "pros": [
+     "Chất lượng cao, có dây 12V-2x6",
+     "Đủ cho RTX 5070"
+    ],
+    "cons": [
+     "Không dư nhiều nếu nâng cấp VGA mạnh hơn"
+    ]
+   },
+   {
+    "id": "750b",
+    "name": "750W 80 Plus Bronze",
+    "watt": 750,
+    "real": 750,
+    "eff": "80 Plus Bronze",
+    "tier": "B",
+    "atx3": false,
+    "modular": false,
+    "pin8": 2,
+    "price": 1800000,
+    "pros": [
+     "Công suất lớn giá rẻ"
+    ],
+    "cons": [
+     "Dây liền, quạt ồn hơn bản Gold",
+     "Không có dây 12V-2x6"
+    ]
+   },
+   {
+    "id": "850p",
+    "name": "850W 80 Plus Platinum ATX 3.1",
+    "watt": 850,
+    "real": 850,
+    "eff": "80 Plus Platinum",
+    "tier": "A",
+    "atx3": true,
+    "modular": true,
+    "pin8": 4,
+    "price": 4200000,
+    "pros": [
+     "Hiệu suất cao, rất êm",
+     "Bảo hành dài (thường 10 năm)"
+    ],
+    "cons": [
+     "Đắt hơn bản Gold"
+    ]
+   },
+   {
+    "id": "1600t",
+    "name": "1600W 80 Plus Titanium ATX 3.1",
+    "watt": 1600,
+    "real": 1600,
+    "eff": "80 Plus Titanium",
+    "tier": "A",
+    "atx3": true,
+    "modular": true,
+    "pin8": 8,
+    "price": 11000000,
+    "pros": [
+     "Hiệu suất cao nhất, dư cho máy trạm nhiều VGA"
+    ],
+    "cons": [
+     "Cực đắt, vô nghĩa với máy một VGA"
+    ]
+   },
+   {
+    "id": "sfx600",
+    "name": "600W SFX 80 Plus Gold",
+    "watt": 600,
+    "real": 600,
+    "eff": "80 Plus Gold",
+    "tier": "A",
+    "atx3": false,
+    "modular": true,
+    "pin8": 2,
+    "form": "SFX",
+    "price": 2600000,
+    "pros": [
+     "Kích thước SFX nhỏ cho case Mini-ITX"
+    ],
+    "cons": [
+     "Đắt hơn nguồn ATX cùng công suất",
+     "Quạt nhỏ, ồn hơn khi tải nặng"
+    ]
+   },
+   {
+    "id": "sfx850",
+    "name": "850W SFX 80 Plus Platinum ATX 3.1",
+    "watt": 850,
+    "real": 850,
+    "eff": "80 Plus Platinum",
+    "tier": "A",
+    "atx3": true,
+    "modular": true,
+    "pin8": 2,
+    "form": "SFX",
+    "price": 4600000,
+    "pros": [
+     "Nhỏ mà đủ cho VGA cao cấp trong case ITX",
+     "Có dây 12V-2x6"
+    ],
+    "cons": [
+     "Rất đắt"
+    ]
+   }
+  ],
+  "case": [
+   {
+    "id": "itx",
+    "name": "Case Mini-ITX 12 lít",
+    "forms": [
+     "ITX"
+    ],
+    "gpuMax": 300,
+    "coolerMax": 70,
+    "radMax": 240,
+    "airflow": "low",
+    "fans": 0,
+    "psu": "SFX",
+    "price": 2400000,
+    "pros": [
+     "Đặt gọn trên bàn, dễ mang đi"
+    ],
+    "cons": [
+     "Chỉ vừa main Mini-ITX, tản khí ≤ 70mm",
+     "Lắp khó, nhiệt độ cao hơn"
+    ]
+   },
+   {
+    "id": "matx",
+    "name": "Case mATX mini tower",
+    "forms": [
+     "mATX",
+     "ITX"
+    ],
+    "gpuMax": 300,
+    "coolerMax": 158,
+    "radMax": 240,
+    "airflow": "mid",
+    "fans": 1,
+    "price": 950000,
+    "pros": [
+     "Rẻ, nhỏ gọn"
+    ],
+    "cons": [
+     "Không vừa main ATX",
+     "Ít quạt đi kèm"
+    ]
+   },
+   {
+    "id": "mesh",
+    "name": "Case ATX mặt lưới (airflow)",
+    "forms": [
+     "ATX",
+     "mATX",
+     "ITX"
+    ],
+    "gpuMax": 380,
+    "coolerMax": 170,
+    "radMax": 360,
+    "airflow": "high",
+    "fans": 3,
+    "price": 1900000,
+    "pros": [
+     "Thoáng gió, kèm 3 quạt",
+     "Có lưới lọc bụi, nhiều chỗ đi dây"
+    ],
+    "cons": [
+     "Bám bụi nhanh nếu phòng nhiều bụi"
+    ]
+   },
+   {
+    "id": "glass",
+    "name": "Case ATX mặt trước kính kín",
+    "forms": [
+     "ATX",
+     "mATX",
+     "ITX"
+    ],
+    "gpuMax": 400,
+    "coolerMax": 165,
+    "radMax": 360,
+    "airflow": "low",
+    "fans": 0,
+    "price": 2300000,
+    "pros": [
+     "Đẹp, khoe linh kiện RGB"
+    ],
+    "cons": [
+     "Mặt trước kín: hút gió kém, máy nóng hơn",
+     "Không kèm quạt, phải mua thêm"
+    ]
+   },
+   {
+    "id": "full",
+    "name": "Case Full Tower E-ATX",
+    "forms": [
+     "E-ATX",
+     "ATX",
+     "mATX",
+     "ITX"
+    ],
+    "gpuMax": 450,
+    "coolerMax": 185,
+    "radMax": 420,
+    "airflow": "high",
+    "fans": 4,
+    "price": 3600000,
+    "pros": [
+     "Rộng rãi, dễ đi dây, vừa mọi VGA"
+    ],
+    "cons": [
+     "To, nặng, tốn chỗ"
+    ]
+   },
+   {
+    "id": "office",
+    "name": "Case văn phòng mATX giá rẻ",
+    "forms": [
+     "mATX",
+     "ITX"
+    ],
+    "gpuMax": 260,
+    "coolerMax": 140,
+    "radMax": 0,
+    "airflow": "low",
+    "fans": 0,
+    "price": 500000,
+    "pros": [
+     "Rẻ nhất"
+    ],
+    "cons": [
+     "Thép mỏng, bí gió, không kèm quạt",
+     "Không lắp được AIO, VGA dài"
+    ]
+   },
+   {
+    "id": "atxbudget",
+    "name": "Case ATX mid tower giá rẻ",
+    "forms": [
+     "ATX",
+     "mATX",
+     "ITX"
+    ],
+    "gpuMax": 330,
+    "coolerMax": 160,
+    "radMax": 240,
+    "airflow": "mid",
+    "fans": 1,
+    "price": 900000,
+    "pros": [
+     "Rẻ mà vừa main ATX"
+    ],
+    "cons": [
+     "Ít quạt, không gian đi dây chật"
+    ]
+   },
+   {
+    "id": "matxmesh",
+    "name": "Case mATX mặt lưới",
+    "forms": [
+     "mATX",
+     "ITX"
+    ],
+    "gpuMax": 340,
+    "coolerMax": 165,
+    "radMax": 280,
+    "airflow": "high",
+    "fans": 3,
+    "price": 1300000,
+    "pros": [
+     "Nhỏ gọn mà thoáng, kèm 3 quạt"
+    ],
+    "cons": [
+     "Không vừa main ATX"
+    ]
+   },
+   {
+    "id": "itx20",
+    "name": "Case Mini-ITX đứng 20 lít",
+    "forms": [
+     "ITX"
+    ],
+    "gpuMax": 335,
+    "coolerMax": 120,
+    "radMax": 280,
+    "airflow": "mid",
+    "fans": 2,
+    "psu": "SFX",
+    "price": 2600000,
+    "pros": [
+     "Nhỏ nhưng vừa VGA dài, thoáng hơn case ITX 12 lít"
+    ],
+    "cons": [
+     "Chỉ dùng nguồn SFX",
+     "Tản khí tối đa 120mm"
+    ]
+   },
+   {
+    "id": "dualglass",
+    "name": "Case ATX \"bể cá\" kính 2 mặt",
+    "forms": [
+     "ATX",
+     "mATX",
+     "ITX"
+    ],
+    "gpuMax": 420,
+    "coolerMax": 170,
+    "radMax": 360,
+    "airflow": "mid",
+    "fans": 0,
+    "price": 2800000,
+    "pros": [
+     "Khoe linh kiện từ 2 mặt kính, khoang nguồn tách riêng",
+     "Hút gió từ đáy và hông"
+    ],
+    "cons": [
+     "Không kèm quạt, cần mua 6–9 quạt",
+     "Bám bụi, cần dọn thường xuyên"
+    ]
+   },
+   {
+    "id": "silent",
+    "name": "Case ATX yên tĩnh (có cách âm)",
+    "forms": [
+     "ATX",
+     "mATX",
+     "ITX"
+    ],
+    "gpuMax": 420,
+    "coolerMax": 185,
+    "radMax": 360,
+    "airflow": "mid",
+    "fans": 3,
+    "price": 3200000,
+    "pros": [
+     "Mút cách âm, máy rất êm",
+     "Rộng, dễ lắp"
+    ],
+    "cons": [
+     "Nóng hơn case lưới vài độ",
+     "Đắt, nặng"
+    ]
+   }
+  ]
+ }
+}

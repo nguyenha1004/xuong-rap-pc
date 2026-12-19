@@ -1,0 +1,7 @@
+# Thư mục bộ nhớ đệm của Godot (tự tạo lại khi mở dự án)
+.godot/
+# Bản game đã xuất
+build/
+# Ảnh do bài kiểm tra tự động chụp
+tests/screenshots/
+*.tmp

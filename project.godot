@@ -1,0 +1,36 @@
+; Engine configuration file.
+; Mở dự án này bằng Godot 4.5 trở lên.
+
+config_version=5
+
+[application]
+
+config/name="Xưởng Ráp PC"
+config/description="Game giả lập build PC cho người mới: chọn linh kiện, kiểm tra tương thích, lắp ráp 3D và học kiến thức phần cứng."
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.5", "GL Compatibility")
+config/icon="res://icon.svg"
+
+[autoload]
+
+Game="*res://scripts/game.gd"
+
+[display]
+
+window/size/viewport_width=1600
+window/size/viewport_height=900
+window/size/window_width_override=1440
+window/size/window_height_override=810
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[gui]
+
+theme/custom_font="res://assets/fonts/BeVietnamPro-Regular.ttf"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+anti_aliasing/quality/msaa_3d=2
+environment/defaults/default_clear_color=Color(0.909, 0.925, 0.917, 1)

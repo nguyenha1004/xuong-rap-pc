@@ -1,0 +1,108 @@
+[
+ {
+  "id": "office",
+  "client": "Chị Lan · kế toán",
+  "title": "Máy văn phòng – học tập",
+  "budget": 12000000,
+  "level": "Dễ",
+  "brief": "Chạy Excel, phần mềm kế toán, họp Zoom và hơn 20 tab Chrome cùng lúc. Không chơi game. Muốn máy êm, bền, tiết kiệm.",
+  "goals": [
+   "budget",
+   "ram16",
+   "ssd",
+   "display",
+   "goodpsu"
+  ],
+  "goal_labels": [
+   "Tổng chi phí ≤ 12 triệu",
+   "RAM ≥ 16GB, chạy kênh đôi",
+   "Ổ cài Windows là SSD",
+   "Xuất được hình ảnh",
+   "Nguồn có thương hiệu, chứng nhận 80 Plus"
+  ]
+ },
+ {
+  "id": "esports",
+  "client": "Minh · sinh viên",
+  "title": "Gaming eSports 1080p",
+  "budget": 20000000,
+  "level": "Vừa",
+  "brief": "Chơi Valorant, CS2, Liên Minh Huyền Thoại trên màn 240Hz, thỉnh thoảng chơi game AAA ở 1080p.",
+  "goals": [
+   "budget",
+   "es200",
+   "aaa60",
+   "ram16",
+   "temp85"
+  ],
+  "goal_labels": [
+   "Tổng chi phí ≤ 20 triệu",
+   "Game eSports 1080p ≥ 200 FPS",
+   "Game AAA 1080p ≥ 60 FPS",
+   "RAM ≥ 16GB, chạy kênh đôi",
+   "Nhiệt CPU khi tải nặng < 85°C"
+  ]
+ },
+ {
+  "id": "aaa",
+  "client": "Tuấn · streamer",
+  "title": "Gaming AAA màn 2K",
+  "budget": 40000000,
+  "level": "Khó",
+  "brief": "Chơi game AAA mới ở 2560×1440 thiết lập cao, vừa chơi vừa stream.",
+  "goals": [
+   "budget",
+   "aaa1440",
+   "vram12",
+   "ram32",
+   "headroom"
+  ],
+  "goal_labels": [
+   "Tổng chi phí ≤ 40 triệu",
+   "Game AAA 1440p ≥ 90 FPS",
+   "VRAM ≥ 12GB",
+   "RAM ≥ 32GB",
+   "Nguồn dư ≥ 25% so với tải"
+  ]
+ },
+ {
+  "id": "creator",
+  "client": "Studio Hạ · dựng phim",
+  "title": "Dựng phim 4K & render 3D",
+  "budget": 55000000,
+  "level": "Khó",
+  "brief": "Dựng video 4K trên Premiere / DaVinci Resolve, render Blender. Cần nhiều nhân, nhiều RAM, ổ dung lượng lớn.",
+  "goals": [
+   "budget",
+   "multi85",
+   "ram64",
+   "gpucr",
+   "ssd2t"
+  ],
+  "goal_labels": [
+   "Tổng chi phí ≤ 55 triệu",
+   "Điểm đa nhân ≥ 85/100",
+   "RAM ≥ 64GB",
+   "VGA ≥ 16GB VRAM, đủ mạnh để render",
+   "SSD NVMe ≥ 2TB"
+  ]
+ },
+ {
+  "id": "free",
+  "client": "Chính bạn",
+  "title": "Xây tự do",
+  "budget": null,
+  "level": "Tự do",
+  "brief": "Không giới hạn ngân sách. Ghép bất kỳ cấu hình nào để xem hiệu năng, độ tương thích và học từ các cảnh báo.",
+  "goals": [
+   "display",
+   "headroom",
+   "temp85"
+  ],
+  "goal_labels": [
+   "Xuất được hình ảnh",
+   "Nguồn dư ≥ 25% so với tải",
+   "Nhiệt CPU khi tải nặng < 85°C"
+  ]
+ }
+]
